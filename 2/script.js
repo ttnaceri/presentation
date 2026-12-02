@@ -344,13 +344,18 @@ const SLIDES = [
       </div>
     `
   },
-  {
+    {
     html: `
-      <div style="text-align:center; display:flex; flex-direction:column; align-items:center; gap:20px;">
+      <div style="text-align:center; display:flex; flex-direction:column; align-items:center; gap:16px;">
         <span class="kicker">СОР-2 · 10 класс · 2026–2027</span>
-        <h2 class="title">Спасибо за внимание!</h2>
+        <h2 class="title" style="margin-bottom: 0;">Спасибо за внимание!</h2>
         <p class="lead" style="margin:0 auto;">Будьте здоровы и выбирайте здоровый образ жизни каждый день.</p>
-        <div class="hero__authors" style="justify-content:center; margin-top:10px;">
+        
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/qbijpLuH4S4?si=SBn6Z6Zud9ApJQeo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="hero__authors" style="justify-content:center; margin-top:0;">
           <span class="author"><span class="author__ava">Э</span>Эргашев Хусниддин</span>
           <span class="author"><span class="author__ava">Н</span>Нажабов Зафар</span>
           <span class="author"><span class="author__ava">А</span>Абдумажидов Абдулазиз</span>
