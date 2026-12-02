@@ -3,31 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Здоровый образ жизни. Что это? — СОР-2, 10 класс</title>
+  <title>ЗОЖ · СОР-2 · 10 класс</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Зоны навигации -->
+  <!-- Fon effektlari (gradient nurlar) -->
+  <div class="bg-orb bg-orb--1"></div>
+  <div class="bg-orb bg-orb--2"></div>
+  <div class="bg-orb bg-orb--3"></div>
+
+  <!-- Navigatsiya zonalari -->
   <div class="nav-zone nav-zone--left" id="zoneLeft" aria-hidden="true"></div>
   <div class="nav-zone nav-zone--right" id="zoneRight" aria-hidden="true"></div>
 
-  <!-- Верхняя плашка -->
+  <!-- Yuqori panel -->
   <header class="topbar">
     <div class="topbar__brand">
       <span class="topbar__dot"></span>
-      <span>ЗОЖ · СОР-2 · 10 класс</span>
+      <span>HEALTH & SCIENCE · СОР-2</span>
     </div>
-    <div class="topbar__year">2026–2027 учебный год</div>
+    <div class="topbar__year">2026–2027</div>
   </header>
 
-  <!-- Сцена презентации -->
+  <!-- Asosiy slaydlar maydoni -->
   <main class="stage" id="stage" aria-live="polite"></main>
 
-  <!-- Нижняя панель -->
+  <!-- Pastki panel -->
   <footer class="bottombar">
     <div class="bottombar__left">
-      <button class="ctrl" id="btnPrev" title="Назад (←)" aria-label="Назад">‹</button>
-      <button class="ctrl" id="btnNext" title="Вперёд (→)" aria-label="Вперёд">›</button>
+      <button class="ctrl" id="btnPrev" aria-label="Назад">←</button>
+      <button class="ctrl" id="btnNext" aria-label="Вперёд">→</button>
     </div>
 
     <div class="bottombar__center">
@@ -35,14 +40,12 @@
         <div class="progress__bar" id="progressBar"></div>
       </div>
       <div class="counter">
-        <span id="pageCurrent">01</span>
-        <span class="counter__sep">/</span>
-        <span id="pageTotal">15</span>
+        <span id="pageCurrent">01</span> <span class="counter__sep">/</span> <span id="pageTotal">15</span>
       </div>
     </div>
 
     <div class="bottombar__right">
-      <button class="ctrl ctrl--fs" id="btnFs" title="Полный экран (F)" aria-label="Полный экран">⛶</button>
+      <button class="ctrl" id="btnFs" title="Полный экран (F)">[ ]</button>
     </div>
   </footer>
 
