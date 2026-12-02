@@ -87,9 +87,8 @@ const SLIDES = [
             <span class="author"><span class="author__ava">Э</span>Эргашев Хусниддин</span>
             <span class="author"><span class="author__ava">Н</span>Нажабов Зафар</span>
             <span class="author"><span class="author__ava">А</span>Абдумажидов Абдулазиз</span>
-            <span class="author"><span class="author__ava">3</span>noone3</span>
-            <span class="author"><span class="author__ava">4</span>noone4</span>
-            <span class="author"><span class="author__ava">5</span>noone5</span>
+            <span class="author"><span class="author__ava">Д</span>Джалолиддин Хайиткулов</span>
+            <span class="author"><span class="author__ava">Д</span>Джуманов Иззатилло</span>
           </div>
         </div>
       </div>
