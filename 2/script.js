@@ -351,12 +351,11 @@ const SLIDES = [
         <h2 class="title">Спасибо за внимание!</h2>
         <p class="lead" style="margin:0 auto;">Будьте здоровы и выбирайте здоровый образ жизни каждый день.</p>
         <div class="hero__authors" style="justify-content:center; margin-top:10px;">
-          <span class="author"><span class="author__ava">E</span>Ergashev Husniddin</span>
-          <span class="author"><span class="author__ava">N</span>Najabov Zafar</span>
-          <span class="author"><span class="author__ava">A</span>Abdumajidov Abdulaziz</span>
-          <span class="author"><span class="author__ava">3</span>noone3</span>
-          <span class="author"><span class="author__ava">4</span>noone4</span>
-          <span class="author"><span class="author__ava">5</span>noone5</span>
+          <span class="author"><span class="author__ava">Э</span>Эргашев Хусниддин</span>
+          <span class="author"><span class="author__ava">Н</span>Нажабов Зафар</span>
+          <span class="author"><span class="author__ava">А</span>Абдумажидов Абдулазиз</span>
+          <span class="author"><span class="author__ava">Д</span>Джалолиддин Хайиткулов</span>
+          <span class="author"><span class="author__ava">Д</span>Джуманов Иззатилло</span>
         </div>
       </div>
     `
