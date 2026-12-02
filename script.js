@@ -84,9 +84,9 @@ const SLIDES = [
         <div style="display:flex; flex-wrap:wrap; gap:20px; align-items:center; margin-top:20px;">
           <div style="width:120px; height:120px;">${svgHeart}</div>
           <div class="hero__authors">
-            <span class="author"><span class="author__ava">E</span>Ergashev Husniddin</span>
-            <span class="author"><span class="author__ava">N</span>Najabov Zafar</span>
-            <span class="author"><span class="author__ava">A</span>Abdumajidov Abdulaziz</span>
+            <span class="author"><span class="author__ava">Э</span>Эргашев Хусниддин</span>
+            <span class="author"><span class="author__ava">Н</span>Нажабов Зафар</span>
+            <span class="author"><span class="author__ava">А</span>Абдумажидов Абдулазиз</span>
             <span class="author"><span class="author__ava">3</span>noone3</span>
             <span class="author"><span class="author__ava">4</span>noone4</span>
             <span class="author"><span class="author__ava">5</span>noone5</span>
